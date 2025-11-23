@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Internal CSS -->
+    <style>
+        .internal-form {
+            background-color:  rgb(1, 24, 35);
+            padding: 20px;
+            color: white;
+        }
+         .internal-form label {
+            display: block;
+            color: rgb(255, 255, 255);
+        }
+        .internal-form input[type="text"],
+        .internal-form input[type="email"],
+        .internal-form select {
+            width: 50%;
+            padding: 10px;
+        }
+        .internal-form button {
+            background-color: #9a0c0c;
+            color: white;
+            padding: 10px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Inline CSS Example -->
+    <form style="background-color: rgb(1, 34, 48); padding: 15px;">
+        <h2 style="color: white">Login Form (Inline CSS)</h2>
+        <label for="username" style="display:flex; margin-bottom: 5px; color: white;">Username:</label>
+        <input type="text" id="username" name="username" style="width: 50%; padding: 8px;">
+        <label for="password" style="display: flex; margin-bottom: 5px; color: white;">Password:</label>
+        <input type="password" id="password" name="password" style="width: 50%; padding: 8px;">
+        <br><button type="submit" style="background-color: #9a0c0c; color: white; padding: 10px; margin-top: 10px;">Login</button>
+    </form>
+
+    <!-- Internal CSS Example -->
+    <form class="internal-form">
+        <h2>Contact Form (Internal CSS)</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="2" style="width: 50%; padding: 10px;"></textarea>
+        <br><button type="submit">submit</button>
+    </form>
+
+    <!-- External CSS Example -->
+    <form class="external-form">
+        <h2>Registration Form (External CSS)</h2>
+        <div class="form-group">
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname" required>
+        </div>
+        <div class="form-group">
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="contact">Phone Number:</label>
+            <input type="number" id="contact" name="contact" required>
+        </div>
+        <div class="form-group">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+        </div>
+        
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
